@@ -1,6 +1,6 @@
-* Home
-* Examined fields
-* Log-Format string
-  * Apache2
-  * Nginx
-  * IIS
+* [Home](https://github.com/elB4RTO/LogDoctor/wiki)
+* [Examined fields]()
+* [Log-Format string]()
+  * [Apache2]()
+  * [Nginx]()
+  * [IIS]()
