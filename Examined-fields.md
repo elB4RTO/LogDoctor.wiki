@@ -10,28 +10,80 @@ The only **considered fields** are:
 
 <br/><br/>
 
-## Date
+### Date
 
-## Time
+The date on which the activity occurred
 
-## Protocol
+<br/>
 
-## Method
+### Time
 
-## URI
+Time the request was received
 
-## Query
+<br/>
 
-## Bytes received
+### Protocol
 
-## Bytes sent
+The request's protocol
 
-## Time taken
+<br/>
 
-## User-agent
+### Method
 
-## IP address
+The request's method
 
-## Cookie
+<br/>
 
-## Referrer
+### URI
+
+The URI path requested, not including any query string
+
+<br/>
+
+### Query
+
+The query string (if any)
+
+<br/>
+
+### Bytes received
+
+The number of bytes received
+
+<br/>
+
+### Bytes sent
+
+The number of bytes sent
+
+<br/>
+
+### Time taken
+
+The time taken to serve the request
+
+<br/>
+
+### User-agent
+
+Web-browser or bot identification string
+
+<br/>
+
+### IP address
+
+The IP address of the client that made the request
+
+<br/>
+
+### Cookie
+
+The content of the cookie (if any)
+
+<br/>
+
+### Referrer
+
+The site which provided a link to the current site
+
+<br/>
